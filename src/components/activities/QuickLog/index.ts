@@ -1,0 +1,2 @@
+export { QuickLog } from './QuickLog';
+
