@@ -1,0 +1,2 @@
+export { JoinChallengeButton } from './JoinChallengeButton';
+

@@ -1,0 +1,18 @@
+:root {
+  --color-primary: #0ea5e9;
+  --color-secondary: #8b5cf6;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-gray: #6b7280;
+  
+  --spacing-unit: 8px;
+  --border-radius: 8px;
+  --transition-speed: 200ms;
+}
+
+.dark {
+  --color-background: #1f2937;
+  --color-foreground: #f9fafb;
+}
+

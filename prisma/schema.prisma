@@ -1,0 +1,36 @@
+// This file is for Prisma schema (partial migration from Mongoose)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("MONGODB_URI")
+}
+
+// Only User model migrated so far (technical debt - incomplete migration)
+model User {
+  id       String   @id @default(auto()) @map("_id") @db.ObjectId
+  email    String   @unique
+  password String
+  name     String?
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // TODO: Migrate other fields from Mongoose User model:
+  // - avatar
+  // - level
+  // - points
+  // - achievements
+  // - preferences
+  // - stats
+}
+
+// TODO: Migrate other models from Mongoose:
+// - Challenge
+// - Activity
+// - Achievement
+// - Friendship
+

@@ -1,0 +1,30 @@
+/* Shared component styles */
+
+.container-old {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.btn-old {
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.card-old {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.text-primary-old {
+  color: #0ea5e9;
+}
+
+.text-secondary-old {
+  color: #8b5cf6;
+}
+
