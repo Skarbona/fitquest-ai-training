@@ -1,5 +1,8 @@
 # FitQuest2025
 
+A Next.js fitness challenge portal with activity tracking, leaderboards, and social features.
+
+> **Note:** This is a synthetic codebase designed for AI training purposes. It contains realistic patterns, technical debt, and mixed approaches to simulate a real-world application.
 
 ## Quick Start
 
