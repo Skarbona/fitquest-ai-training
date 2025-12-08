@@ -1,0 +1,6 @@
+<svg width="200" height="150" viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="150" fill="#ffedd5"/>
+  <rect x="80" y="50" width="40" height="60" rx="5" fill="#f59e0b"/>
+  <text x="100" y="130" font-family="Arial" font-size="14" fill="#92400e" text-anchor="middle">Strength</text>
+</svg>
+
